@@ -1,10 +1,10 @@
-# SnooPods – 8-Pod Reaktions-Trainingssystem (DIY)
+# SnooPods v3 – 8-Pod Reaktions-Trainingssystem (Tripod-Pod & runde Mehrfarb-PodBase)
 
-Ein vollständiges Open-Source-DIY-Projekt für **8 kabellose Reaktions-Pods („SnooPods“)** inkl. **grüner TPU-PodBase** (angelehnt an die BlazePod PodBase Duo) mit **Arduino (ESP32-C3)**, **Android-App (Kotlin & Jetpack Compose)**, **3D-druckbarem Gehäuse (OpenSCAD + STL)** und kompletter **Stückliste (BOM)** für ca. **105–150 € Gesamtbudget**.
+Ein vollständiges Open-Source-DIY-Projekt für **8 kabellose, mehrfarbige 3-Lobe-Tripod-Reaktions-Pods („SnooPods“)** inkl. **runder grün/schwarzer TPU-PodBase** (mit interner Tripod-Verdrehsicherung) für **Arduino (ESP32-C3)**, **Android-App (Kotlin & Jetpack Compose)**, **Snapmaker U1 Multi-Color 3D-Druck (OpenSCAD + STL)** und kompletter **Stückliste (BOM)** für ca. **105–150 € Gesamtbudget**.
 
-| Gesamtansicht: SnooPod + grüne PodBase | Grüne PodBase alleine (TPU 95A) | SnooPod alleine (zusammengebaut) |
+| Gesamtansicht: Tripod-SnooPod + runde PodBase | Runde Mehrfarb-PodBase alleine (TPU 95A) | Tripod-SnooPod alleine (zusammengebaut) |
 |:---:|:---:|:---:|
-| ![SnooPod mit grüner PodBase](cad/renders/01_snoopod_mit_base.png) | ![SnooPod PodBase alleine](cad/renders/02_podbase_alleine.png) | ![SnooPod alleine zusammengebaut](cad/renders/03_pod_alleine_assembled.png) |
+| ![SnooPod v3 mit runder PodBase](cad/renders/v3_01_snoopod_mit_base.png) | ![SnooPod v3 PodBase alleine](cad/renders/v3_02_podbase_alleine.png) | ![SnooPod v3 Tripod alleine](cad/renders/v3_03_pod_alleine_assembled.png) |
 
 ---
 

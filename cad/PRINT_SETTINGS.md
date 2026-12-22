@@ -1,28 +1,28 @@
-# 3D-Druck-Anleitung – SnooPods v2 (Leichtbau-Tripod + seitliche Verschraubung)
+# 3D-Druck-Anleitung – SnooPods v3 (Tripod-Pod + runde Mehrfarb-PodBase)
+**Optimiert für Snapmaker U1 (4-Toolhead Mehrfarbdruck) – komplett supportfrei!**
 
-Alle 5 druckbaren v2-Bauteile sind **komplett supportfrei**, gewichts- und materialoptimiert und als geprüfte, wasserdichte `.stl`-Dateien (`Simple: yes, Volumes: 2`) unter `cad/stl/` exportiert.
+## 1. Übersicht der Druckteile & exakte Gewichte (für 8 SnooPods v3)
 
-## Exakte Bauteilgewichte & Druckparameter (für 8 SnooPods v2)
+| Bauteil | Standard-STL (1-farbig) | Snapmaker U1 Multi-Color STLs (`cad/stl/multicolor/`) | Menge (8 Pods) | Gewicht (1× / 8×) | Empf. Filament |
+|---|---|---|---:|---:|---|
+| **Tripod-Gehäusebasis** | `stl/pod_base.stl` | `pod_base_black.stl` + `pod_base_accent_green.stl` | **8×** | ~29,8 g / **239 g** | Rapid PETG Black + Grün-Akzent |
+| **Tripod-Diffusor-Kuppel** | `stl/pod_dome.stl` | *(einfarbig transluzent)* | **8×** | **~8,4 g / 67 g** | Rapid PETG Transparent (1,0 mm Wand!) |
+| **Tripod-Deckelring** *(glatt oben, 3 seitl. M3)* | `stl/pod_collar.stl` | `pod_collar_black.stl` + `pod_collar_accent_green.stl` | **8×** | **~11,2 g / 90 g** | PETG/TPU Black + Grüner Halo & Ecken |
+| **Runde PodBase** *(mit Tripod-Aufnahme)* | `stl/snoopod_podbase.stl` | `snoopod_podbase_green.stl` + `snoopod_podbase_accent_black.stl` | **8×** | ~59,5 g / **476 g** | Elegoo TPU 95A Green + Black Akzente |
+| **Tripod 8-Pod Lade-Caddy** | `stl/pod_caddy.stl` | *(einfarbig)* | **1×** | ~138 g | Rapid PETG Black |
 
-| STL-Datei | Menge (8 Pods) | Empf. Material (Snapmaker U1) | Schichthöhe / Wände / Infill | Support | Gewicht (1× / 8×) | Ersparnis vs. v1 |
-|---|---:|---|---|---|---|---|
-| `stl/pod_base.stl` | **8×** | Elegoo Rapid PETG Black | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~30,5 g / **244 g** | kompakter Ø 88 mm + 3-Arm-Tripod |
-| `stl/pod_dome.stl` | **8×** | Elegoo Rapid PETG Transparent | 0,20 mm / 2–3 Wände (1,0 mm Wand) | **Nein** | ~11,4 g / **91 g** | **−39 %** & hellere LEDs |
-| `stl/pod_collar.stl` | **8×** | **Elegoo TPU 95A Green** | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~12,8 g / **103 g** | **−21 %**, glatte Oberseite |
-| `stl/snoopod_podbase.stl` | **8×** | **Elegoo TPU 95A Green** | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~26,3 g / **211 g** | **−56 %** (3-Bein Tripod!) |
-| `stl/pod_caddy.stl` | **1×** (Optional) | Elegoo Rapid PETG Black | 0,24 mm / 3 Wände / 15 % Gyroid | **Nein** | ~81,8 g | **−26 %** |
+> **1 kompletter SnooPod v3 (Basis + Kuppel + Deckel) wiegt gedruckt nur ~49,4 g!**
+> Alle 8 Pods + 8 runde PodBases passen bequem auf **je 1 Spule (1000 g)** *Elegoo Rapid PETG Black*, *Elegoo Rapid PETG Transparent* und *Elegoo TPU 95A Green* (plus optional *Elegoo Rapid TPU 95A Black* für die schwarzen Kontrast-Akzente der PodBase).
 
-> **Material-Gesamtverbrauch für alle 8 SnooPods v2 (inkl. 8× grüne Tripod-PodBase + Caddy):**
-> - **Elegoo TPU 95A Green:** 8× PodBase (~211 g) + 8× Deckelring (~103 g) = **nur ~314 g gesamt!** (1 Spule 1000 g reicht für **über 3 komplette 8-Pod-Sets**!)
-> - **Elegoo Rapid PETG Black:** 8× Basis (~244 g) + 1× Caddy (~82 g) = **~326 g**
-> - **Elegoo Rapid PETG Transparent:** 8× Diffusor-Kuppel = **nur ~91 g**
+---
 
-## Tipps für den Snapmaker U1
+## 2. Mehrfarbdruck am Snapmaker U1 (Snapmaker Orca – 3 Klicks!)
 
-1. **Seitliche 120°-Verschraubung (`pod_base.stl` + `pod_collar.stl`):**
-   - Pro Pod werden nur noch **3× M3×6 mm Schrauben** und **3× ruthex M3 Einschmelzmuttern** benötigt (24 statt 32 für 8 Pods!).
-   - `pod_collar.stl` liegt bereits **mit der glatten Oberseite nach unten** auf dem Druckbett → perfekt glatte, schraubenfreie Oberfläche ohne Support!
-2. **Grüne 3-Bein-Tripod-PodBase (`snoopod_podbase.stl`):**
-   - Am Snapmaker U1 für TPU unbedingt **Manual Loading** (kein Auto-Feed), **Dynamic Flow Calibration AUS**, 25–40 mm/s.
-   - Die 3 Tripod-Füße haben Ø 4,6 mm Ösen für optionale Rasen-Heringe bei Outdoor-Training.
-   - Der gebogene **`SNOOPODS`**-Schriftzug vorne lässt sich in *Snapmaker Orca* per *Color Painting* direkt 2-farbig drucken.
+Alle Dateien in `cad/stl/multicolor/` liegen **exakt auf demselben Ursprung `[0, 0, 0]`**:
+1. Markiere im Explorer **beide zusammengehörigen Dateien** gleichzeitig (z. B. `pod_collar_black.stl` + `pod_collar_accent_green.stl`) und ziehe sie gemeinsam in **Snapmaker Orca**.
+2. Wenn Orca fragt: *„Als ein einziges Objekt mit mehreren Teilen laden?“* → **JA** klicken!
+3. Weise unter *Objekte* einfach jedem Teil seinen Toolhead zu:
+   - **Pod-Basis & Deckel:** Toolhead 1 = `Rapid PETG Black`, Toolhead 2 = `Rapid PETG Green` *(oder `TPU 95A Green`)*
+   - **Runde PodBase:** Toolhead 1 = `Elegoo TPU 95A Green`, Toolhead 2 = `Elegoo Rapid TPU 95A Black` *(Manual Loading für TPU, Dynamic Flow Calibration AUS!)*
+4. **Druckausrichtung:** `pod_dome.stl` und `pod_collar*.stl` sind bereits **um 180° gedreht** (glatte Oberseite auf dem Druckbett) → **komplett ohne Support druckbar!**
+5. **Seitliche Verschraubung:** Pro SnooPod nur **3× M3×6 mm Schrauben** (ISO 7380 / DIN 912) seitlich auf die 3 geraden Flanken in **3× ruthex M3×5,7 Einschmelzmuttern** (24 Stk. für alle 8 Pods).
