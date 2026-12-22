@@ -1,10 +1,10 @@
-# SnooPods v3 – 8-Pod Reaktions-Trainingssystem (Tripod-Pod & runde Mehrfarb-PodBase)
+# SnooPods v4 – IP65 8-Pod Reaktions-Trainingssystem (Tripod-Pod & runde Fachwerk-PodBase)
 
-Ein vollständiges Open-Source-DIY-Projekt für **8 kabellose, mehrfarbige 3-Lobe-Tripod-Reaktions-Pods („SnooPods“)** inkl. **runder grün/schwarzer TPU-PodBase** (mit interner Tripod-Verdrehsicherung) für **Arduino (ESP32-C3)**, **Android-App (Kotlin & Jetpack Compose)**, **Snapmaker U1 Multi-Color 3D-Druck (OpenSCAD + STL)** und kompletter **Stückliste (BOM)** für ca. **105–150 € Gesamtbudget**.
+Ein vollständiges Open-Source-DIY-Projekt für **8 kabellose, IP65-spritzwassergeschützte, 100-kg-trittfeste 3-Lobe-Tripod-Reaktions-Pods („SnooPods“)** inkl. **runder grün/schwarzer 45°-Fachwerk-PodBase** (−40 % TPU, Voll-Drainage) für **Arduino (ESP32-C3)**, **Android-App (Kotlin & Jetpack Compose)**, **Snapmaker U1 Multi-Color 3D-Druck (OpenSCAD + 13 STLs)** und kompletter **Stückliste (BOM)**.
 
-| Gesamtansicht: Tripod-SnooPod + runde PodBase | Runde Mehrfarb-PodBase alleine (TPU 95A) | Tripod-SnooPod alleine (zusammengebaut) |
+| Gesamtansicht: IP65 Tripod-Pod + runde PodBase | IP65-Schnittbild (Dichtungen & Hard-Stop) | Tripod-Pod alleine (glatt oben, seitl. M3) |
 |:---:|:---:|:---:|
-| ![SnooPod v3 mit runder PodBase](cad/renders/v3_01_snoopod_mit_base.png) | ![SnooPod v3 PodBase alleine](cad/renders/v3_02_podbase_alleine.png) | ![SnooPod v3 Tripod alleine](cad/renders/v3_03_pod_alleine_assembled.png) |
+| ![SnooPod v4 mit runder PodBase](cad/renders/v4_01_snoopod_mit_base.png) | ![SnooPod v4 IP65 Schnittbild](cad/renders/v4_05_schnitt_wasserdicht.png) | ![SnooPod v4 Tripod alleine](cad/renders/v4_03_pod_alleine_assembled.png) |
 
 ---
 

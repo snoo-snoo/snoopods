@@ -68,26 +68,31 @@ Alle **8 SnooPods** werden elektrisch **100 % identisch** aufgebaut. Der einzige
 
 ---
 
-## 4. Schritt-für-Schritt-Aufbau (pro Pod)
+## 4. Schritt-für-Schritt-Aufbau (SnooPods v4 IP65, pro Pod)
 
-1. **3D-Teile drucken:**
-   - `pod_base.stl` (PETG/PLA+, 0,2 mm Schichthöhe, 25 % Gyroid-Infill, 3 Wände)
-   - `pod_dome.stl` (Transluzentes/Weißes PETG oder PLA, 0,2 mm Schichthöhe, 100 % Infill / 3 Perimeter, kein Support nötig)
-   - `pod_collar.stl` (TPU 95A oder PETG, 0,2 mm Schichthöhe, 20 % Infill)
-2. **Gewindeeinsätze einschmelzen:** Die 4× M3×4×5 mm Einschmelzmuttern mit dem Lötkolben (~220 °C) bündig in die 4 Eckdome der `pod_base` drücken.
-3. **Schalter & TP4056 einsetzen:**
-   - TP4056 USB-C Modul in die Führung an der Seitenwand einsetzen (USB-C-Buchse fluchtet mit der Gehäuseöffnung), mit einem Tropfen Heißkleber sichern.
-   - Mini-Schiebeschalter `SS12D00G3` in den seitlichen Schlitz einsetzen und fixieren.
-4. **Akku einsetzen:** Den 1S LiPo (z. B. 603048) mit doppelseitigem Schaumklebeband in die rechteckige Bodenwanne kleben und an `B+`/`B-` des TP4056 anlöten (**Polarität prüfen!**).
-5. **LED-Ring & Mitteltaster montieren:**
-   - Den 12×12 mm Taster in die zentrale Aufnahme des Trägerrings/Basis einsetzen.
-   - Den 12-LED WS2812B-Ring auf die kreisförmige Auflage (Ø 37 mm) setzen und mit Kabeln nach unten durch die Kabeldurchführung führen.
-   - Die 27 mm Piezo-Scheibe mit einem kleinen Stück dünnem doppelseitigem Klebeband (oder Silikon) von innen an den Rand/Boden der Diffusor-Auflage bzw. mittig auf den Stempel-Puffer kleben, sodass jeder Schlag Vibrationen sauber überträgt.
-6. **ESP32-C3 verkabeln & flashen:**
-   - Zuerst Firmware über USB-C auf den ESP32-C3 flashen (Pod #1 = `blazepod_master`, Pods #2–#8 = `blazepod_slave` mit `POD_ID` 2..8).
-   - Alle Leitungen gemäß Pinout-Tabelle sauber verlöten und den ESP32-C3 in die seitliche Halterung stecken.
-7. **Test & Endmontage:**
-   - Schiebeschalter einschalten → LED-Ring blinkt kurz im Startup-Regenbogen und zeigt dann seine Pod-ID (Anzahl kurzer blauer Blitze = Pod-Nummer).
-   - `pod_dome` auflegen (Stempel sitzt leicht über dem Mitteltaster mit ~0,5 mm Spiel).
-   - `pod_collar` (TPU-Bumper) darüber setzen und mit 4× M3×10 mm Schrauben anziehen.
-   - Anti-Rutsch-Moosgummipad (Ø 78 mm) in die Bodenvertiefung kleben. Fertig!
+1. **3D-Teile drucken (Snapmaker U1, 100 % supportfrei – siehe `cad/PRINT_SETTINGS.md`):**
+   - `pod_base.stl` (bzw. Multi-Color `pod_base_black.stl` + `pod_base_accent_green.stl`, PETG, 4 Wände, 5 Bodenlayer für 100 % geschlossenen IP65-Boden)
+   - `pod_dome.stl` (PETG Transparent, 3 Wände = 1,2 mm solid)
+   - `pod_collar.stl` (bzw. Multi-Color `pod_collar_black.stl` PETG-Kern + `pod_collar_accent_green.stl` TPU/PETG Green)
+   - `pod_gasket.stl` (**Elegoo TPU 95A**, 0,20 mm, 100 % Infill, Flow 1,04 → 1-teilige IP65-Membrandichtung!)
+   - `pod_plugs.stl` (**Elegoo TPU 95A**, 0,16 mm, 100 % Infill → USB-C-Stopfen, Schalter-Stopfen + Piezo-Stempel-Puck!)
+   - `snoopod_podbase.stl` (bzw. Multi-Color `snoopod_podbase_green.stl` + `snoopod_podbase_accent_black.stl`, 45°-Fachwerk-PodBase)
+2. **Seitliche M3-Gewindeeinsätze einschmelzen (hermetische Sacklöcher!):**
+   - Die **3× ruthex M3×5,7 mm Einschmelzmuttern** horizontal mit dem Lötkolben (~220 °C) bündig in die 3 seitlichen Flanken-Taschen (30°, 150°, 270°) der `pod_base` eindrücken. Dank ≥ 2,4 mm Rückwand bleibt das Gehäuse innen 100 % wasserdicht!
+3. **Schalter, TP4056 & Fangband-Stopfen einsetzen:**
+   - TP4056 USB-C Modul an der **30°-Flanke** einsetzen (Buchsenfront ~2,0 mm zurückversetzt im Stadium-Dichtsitz), mit **B-7000 / Neutral-Silikon** fixieren.
+   - `SS12D00G3` Schiebeschalter an der **150°-Flanke** einsetzen und fixieren.
+   - Die Widerhaken-Ankerpins der beiden TPU-Dichtstopfen aus `pod_plugs.stl` fest in die blinden Ø 3,2 mm Ankerlöcher neben den Ports drücken (unverlierbar!).
+4. **Akku & ESP32-C3 montieren:**
+   - 1S LiPo (ideal **603048**, 48×30×6 mm) mit VHB-Tape zwischen die 4 Bodenclips kleben und an `B+`/`B-` des TP4056 löten (**Polarität prüfen!**).
+   - ESP32-C3 SuperMini vorher per USB-C flashen (Pod #1 = `blazepod_master`, Pods #2–#8 = `blazepod_slave`), verkabeln und im freien **90°-Lobus** neben dem LED-Ring (oberhalb des LiPos → optimale BLE/ESP-NOW-Antennen-Reichweite!) fixieren.
+   - *Optional für IP65 Outdoor:* Fertig verlötete Elektronik (ohne USB-C-Buchse, Schalter & Taster!) dünn mit **Kontakt Chemie Plastik 70** einsprühen.
+5. **LED-Ring, Taster & kollisionsfreier Piezo-Puck:**
+   - 12×12 mm Taster zentral und WS2812B 12-LED-Ring auf die T-Profil-Brücke setzen.
+   - 27 mm Piezo-Scheibe flach (Keramikseite nach oben, Kabel durch die Kerbe Richtung 90°) mit dünnem Neutral-Silikon / B-7000 in den Sitz der `pod_dome` kleben.
+   - Den gedruckten **TPU-Stempel-Puck** (aus `pod_plugs.stl`) mittig auf die robuste Messingseite der Piezo-Scheibe kleben → drückt den Taster sauber ohne das Piezo zu blockieren!
+6. **IP65-Endmontage:**
+   - Hauchdünnen Film **Silikonfett** auf die 45°-Regenschirm-Lippe & Kuppelmanschette der `pod_gasket` auftragen.
+   - `pod_dome` von unten in die elastische Manschette der `pod_gasket` einklicken und gemeinsam auf die obere Dichtnut der `pod_base` auflegen.
+   - `pod_collar` über die 3 vertikalen Scher-Nuten aufschieben, leicht andrücken (~2 kg Handkraft) und mit **3× M3×8 mm ISO 7380 Edelstahlschrauben** seitlich bündig verschrauben.
+   - SnooPod in die runde grüne 45°-Fachwerk-`snoopod_podbase` einklicken. Fertig!

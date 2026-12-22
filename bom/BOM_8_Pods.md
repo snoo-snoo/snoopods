@@ -32,26 +32,27 @@ Diese Stückliste deckt den Bau von **8 baugleichen SnooPods** ab (1× Master-Po
 
 | Pos | Material / Teil | Spezifikation | Menge / Pod | Gesamt (8 Pods) | Kosten ca. |
 |---:|---|---|---:|---:|---:|
-| 13 | **Filament Gehäuse (Basis + Caddy)** | Elegoo Rapid PETG Black (~30,5 g/Pod + ~82 g Caddy) | ~30,5 g | ~244 g (+82 g) | 5,00 € |
-| 14 | **Filament Diffusor-Kuppel** | **Elegoo Rapid PETG Transparent** (1,0 mm Wand, ~11,4 g/Pod) | ~11,4 g | ~91 g | 2,50 € |
-| 15 | **Filament Tripod-PodBase + Deckelring** | **Elegoo TPU 95A Green** (~26,3 g PodBase + ~12,8 g Ring = ~39 g/Pod!) | ~39,1 g | ~314 g | 5,50 € |
-| 16 | **Schrauben M3×6 mm (seitlich!)** | Linsen- oder Zylinderkopf (ISO 7380 / DIN 912), Edelstahl (3× im 120°-Raster) | 3 | 24 | 2,00 € |
+| 13 | **Filament Gehäuse, Deckel-Kern & Caddy** | Elegoo Rapid PETG Black (~32,3 g Basis + ~13,8 g Deckel + ~82 g Caddy) | ~46,1 g | ~451 g | 5,50 € |
+| 14 | **Filament Diffusor-Kuppel (IP65 1,2 mm)** | **Elegoo Rapid PETG Transparent** (~9,0 g/Pod, 3 volle Perimeter) | ~9,0 g | ~72 g | 2,00 € |
+| 15 | **Filament Fachwerk-PodBase + IP65 Dichtungen** | **Elegoo TPU 95A Green** (~35,8 g PodBase + ~2,5 g Membran + ~1,3 g Stopfen/Puck!) | ~39,6 g | ~317 g | 5,00 € |
+| 16 | **Schrauben M3×8 mm (seitlich, Edelstahl A2!)** | Linsenkopf (ISO 7380), Edelstahl A2 (3× pro Pod in geschlossene Sacklöcher) | 3 | 24 | 2,50 € |
 | 17 | **Gewindeeinsätze M3 (seitlich!)** | ruthex M3×5,7 mm Einschmelzmuttern (Messing, 3× horizontal/Pod) | 3 | 24 | 2,50 € |
-| 18 | **Anti-Rutsch-Pad (Boden)** | Moosgummi / Silikon-Anti-Rutsch-Matte 2 mm (Ø 78 mm ausschneiden) | 1 | 8 | 3,50 € |
-| 19 | **Doppelseitiges Schaumklebeband** | 3M VHB / Montageband (für Akku & LED-Ring) | ~5 cm | ~40 cm | 1,50 € |
-| | | **Zwischensumme Mechanik & 3D-Druck** | | | **~25,00 €** |
+| 18 | **Anti-Rutsch-Pad (optional ohne PodBase)** | Moosgummi / Silikonmatte 2 mm (Ø 70 mm ausschneiden, entfällt bei Nutzung in TPU-PodBase) | 0–1 | 0–8 | 0–3,50 € |
+| 19 | **Montageband & Neutral-Kleber (IP65)** | 3M VHB + **B-7000 oder Neutral-Silikon (Oxim/Alkoxy)** für Piezo & TP4056 *(kein Essig-Silikon!)* | Set | 1 | 5,00 € |
+| | | **Zwischensumme Mechanik & 3D-Druck** | | | **~22,50 €** |
 
 ---
 
-## 3. Verbrauchsmaterial & Optionale Erweiterungen
+## 3. Verbrauchsmaterial, IP65-Dichtmittel & Optionale Erweiterungen
 
 | Pos | Artikel | Zweck | Empfohlen | Kosten ca. |
 |---:|---|---|---|---:|
 | 20 | **Silikonlitze 26 AWG** (Rot, Schwarz, Gelb/Grün) | Flexible interne Verdrahtung (je 2 m ausreichend für 8 Pods) | Pflicht (falls nicht vorhanden) | 4,00 € |
-| 21 | **Schrumpfschlauch-Set (2–4 mm)** & Heißkleber | Isolation von Widerständen, Zener-Diode & Piezo-Fixierung | Pflicht | 2,50 € |
-| 22 | **8-Port USB-Ladestation + 8× kurzes USB-C-Kabel** | Gleichzeitiges Laden aller 8 Pods nach dem Training | Sehr empfohlen (Optional) | 18,00 € |
-| 23 | **Klettband (Velcro) / Saugnäpfe / Spanngurte** | Befestigung der Pods an Wänden, Boxsäcken, Pfosten, Glas | Optional | 8,00 € |
-| 24 | **3D-gedruckter 8-Pod Transport-Caddy** | Stapelhalterung (`cad/pod_caddy.scad`), ~110 g PETG/PLA | Optional | 2,50 € |
+| 21 | **Schrumpfschlauch-Set (2–4 mm)** | Isolation von Widerständen & Zener-Diode | Pflicht | 2,50 € |
+| 22 | **Silikonfett (O-Ring- / Armaturenfett, 15 g)** | Hauchdünn auf `pod_gasket`-Lippe & `pod_plugs` für echte IP65-Dichtheit | Empfohlen (IP65 Outdoor) | 5,00 € |
+| 23 | **Kontakt Chemie Plastik 70 (Schutzlack, 200 ml)** | Schützt verlötete ESP32-C3 / TP4056 / LED-Platinen vor Kondenswasser | Empfohlen (IP65 Outdoor) | 10,00 € |
+| 24 | **8-Port USB-Ladestation + 8× kurzes USB-C-Kabel** | Gleichzeitiges Laden aller 8 Pods direkt im 45°-Chevron-Caddy | Sehr empfohlen (Optional) | 18,00 € |
+| 25 | **3D-gedruckter 8-Pod Chevron-Caddy** | Ultraleichter Stapelhalter (`cad/stl/pod_caddy.stl`), nur ~82 g PETG | Optional | 1,50 € |
 
 ---
 
