@@ -1,0 +1,24 @@
+Pos,Kategorie,Bauteil,Spezifikation,Menge_pro_Pod,Gesamt_8_Pods,Empfohlene_Kaufmenge,Einzelpreis_EUR,Gesamtpreis_EUR,Hinweise
+1,Elektronik,Mikrocontroller,ESP32-C3 SuperMini USB-C 4MB Flash,1,8,10,2.80,22.40,Arduino-kompatibel; BLE 5 + ESP-NOW
+2,Elektronik,RGB-LED-Ring,WS2812B 12-LED Ring 5050 OD 37mm ID 23mm,1,8,10,1.30,10.40,Direkt an 1S LiPo 3.7V-4.2V ohne Levelshifter
+3,Elektronik,LiPo Akku,1S 3.7V 800-1000mAh Bauform 603048 oder 503040,1,8,8,3.50,28.00,Max. Abmessungen 50x34x9 mm fuer Gehaeuse
+4,Elektronik,Lademodul,TP4056 USB-C mit Schutzschaltung DW01A (6 Pads),1,8,10,0.60,4.80,Unbedingt Version mit OUT+/OUT- Tiefentladeschutz kaufen
+5,Elektronik,Schlagsensor,Piezo-Scheibe 27mm mit Litzen,1,8,10,0.30,2.40,Fuer Schlaege mit Handschuh/Schuh/Ball
+6,Elektronik,Taktiler Taster,Tactile Switch 12x12x7.3mm 4-Pin,1,8,10,0.15,1.20,Dual-Sense fuer praezises leichtes Antippen
+7,Elektronik,Schiebeschalter,SS12D00G3 Mini SPDT 3-Pin,1,8,10,0.15,1.20,Ein/Aus zwischen TP4056 OUT+ und Schaltung
+8,Elektronik,Widerstand 330 Ohm,1/4W Metallschicht 1%,1,8,20,0.03,0.24,In Serie zur WS2812B DIN-Leitung
+9,Elektronik,Widerstand 1 MOhm,1/4W Metallschicht 1%,1,8,20,0.03,0.24,Parallel zur Piezo-Scheibe
+10,Elektronik,Widerstand 100 kOhm,1/4W Metallschicht 1%,2,16,25,0.03,0.48,1:1 Spannungsteiler fuer Akkustand-Messung
+11,Elektronik,Zener-Diode 3.3V,BZX55C3V3 oder 1N4728A,1,8,15,0.08,0.64,Ueberspannungsschutz fuer ESP32 ADC am Piezo
+12,Elektronik,Kondensator,Elko 220uF oder 470uF 10V radial,1,8,10,0.10,0.80,Pufferkondensator direkt an VCC/GND des LED-Rings
+13,3D-Druck,Filament Basis,PETG oder PLA+ Schwarz (~32g/Pod),32g,260g,1 Rolle 1kg,0.75,6.00,Anteilige Filamentkosten
+14,3D-Druck,Filament Diffusor,PETG oder PLA Transparent/Milchweiss (~18g/Pod),18g,150g,1 Rolle 1kg,0.50,4.00,1.0mm Wandstaerke fuer optimale Lichtstreuung
+15,3D-Druck,Filament PodBase & Bumper,Elegoo TPU 95A Green (~76g/Pod inkl. PodBase + Ring),76g,610g,1 Rolle 1kg (3DJake.at),14.39,14.39,Reicht fuer 8x snoopod_podbase.stl + 8x pod_collar.stl
+16,Mechanik,Schrauben M3x10,DIN 912 Zylinderkopf Edelstahl,4,32,50,0.08,2.50,Befestigung Bumper-Ring auf Basis
+17,Mechanik,Gewindeeinsaetze M3,M3x4x5mm Messing Einschmelzmuttern,4,32,50,0.09,3.00,In die 4 Basis-Dome einschmelzen
+18,Mechanik,Anti-Rutsch-Pad,Moosgummi oder Silikonmatte 2mm (D=78mm),1,8,1 Matte,0.44,3.50,Auf Unterseite kleben
+19,Mechanik,Montageband,Doppelseitiges Schaumklebeband 3M,5cm,40cm,1 Rolle,0.19,1.50,Fixierung Akku & LED-Ring
+20,Verbrauch,Silikonlitze,26 AWG Rot/Schwarz/Gelb,0.5m,4m,1 Set,0.50,4.00,Interne Verdrahtung
+21,Verbrauch,Schrumpfschlauch,2-4mm Sortiment + Heisskleber,1,8,1 Set,0.31,2.50,Isolation & Zugentlastung
+22,Optional,USB-C Ladestation,8-Port USB Ladegeraet + 8x USB-C Kabel,0,1,1,18.00,18.00,Gleichzeitiges Laden aller 8 Pods
+23,Optional,Halterungen,Klettband / Saugnapf-Adapter,1,8,1 Set,1.00,8.00,Fuer Wand/Glas/Boxsack-Montage
