@@ -5,15 +5,15 @@
 
 ---
 
-## 1. Empfohlener Warenkorb (Bestes Preis-Leistungs-Verhältnis für 8 SnooPods + 8× PodBase + Caddy)
+## 1. Empfohlener Warenkorb (Bestes Preis-Leistungs-Verhältnis für 8 SnooPods v2 + 8× Tripod-PodBase + Caddy)
 
-| Einsatz am SnooPod | Benötigte Menge (8 Pods) | Produkt auf 3DJake.at | Spule | Preis ca.* | Link |
+| Einsatz am SnooPod (v2 Leichtbau) | Benötigte Menge (8 Pods) | Produkt auf 3DJake.at | Spule | Preis ca.* | Link |
 |---|---:|---|---:|---:|---|
-| **Basis + 8-Pod Caddy** (`pod_base`, `pod_caddy`) | ~370 g | **Elegoo Rapid PETG Black** (High-Speed, schlagfest) | 1000 g | **€ 11,19** | [3DJake.at](https://www.3djake.at/elegoo/rapid-petg-black) |
-| **Diffusor-Kuppel** (`pod_dome`) | ~150 g | **Elegoo Rapid PETG Transparent** (satiniert = idealer LED-Diffusor) | 1000 g | **€ 11,19** | [3DJake.at](https://www.3djake.at/elegoo/rapid-petg-transparent) |
-| **8× Grüne PodBase + 8× Stoßschutz-Ring** (`snoopod_podbase`, `pod_collar`) | **~610 g** (~480 g + 130 g) | **Elegoo TPU 95A Green** *(aktuell −20 %, 1 Spule reicht komplett!)* | 1000 g | **€ 14,39** | [3DJake.at](https://www.3djake.at/elegoo/tpu-95a-green-2?sai=36250) |
-| **Optional: 2. Farbe Stoßschutz / `SNOOPODS`-Schriftzug** (U1 High-Speed) | ~130 g | **Elegoo Rapid TPU 95A Black** *(stabilerer Einzug am U1!)* | 1000 g | **€ 18,39** | [3DJake.at](https://www.3djake.at/elegoo/rapid-tpu-95a-black) |
-| **Gewindeeinsätze** (32 Stk. für 8 Pods nötig) | 32 Stk. | **ruthex Gewindeeinsatz M3 (100 Stück, M3×5,7)** | 100 Stk. | **€ 8,99** | [3DJake.at](https://www.3djake.at/ruthex/gewindeeinsatz-m3-100-stueck) |
+| **Basis + 8-Pod Caddy** (`pod_base`, `pod_caddy`) | **~326 g** (~244 g + 82 g) | **Elegoo Rapid PETG Black** (High-Speed, schlagfest) | 1000 g | **€ 11,19** | [3DJake.at](https://www.3djake.at/elegoo/rapid-petg-black) |
+| **Diffusor-Kuppel** (`pod_dome`, 1,0 mm Wand) | **~91 g** | **Elegoo Rapid PETG Transparent** (satiniert = idealer LED-Diffusor) | 1000 g | **€ 11,19** | [3DJake.at](https://www.3djake.at/elegoo/rapid-petg-transparent) |
+| **8× Grüne Tripod-PodBase + 8× Deckelring** (`snoopod_podbase`, `pod_collar`) | **~314 g** (~211 g + 103 g) | **Elegoo TPU 95A Green** *(aktuell −20 %, 1 Spule reicht für 3 Sets!)* | 1000 g | **€ 14,39** | [3DJake.at](https://www.3djake.at/elegoo/tpu-95a-green-2?sai=36250) |
+| **Optional: 2. Farbe Deckelring / `SNOOPODS`-Schriftzug** (U1 High-Speed) | ~103 g | **Elegoo Rapid TPU 95A Black** *(stabilerer Einzug am U1!)* | 1000 g | **€ 18,39** | [3DJake.at](https://www.3djake.at/elegoo/rapid-tpu-95a-black) |
+| **Gewindeeinsätze** (nur noch **24 Stk.** für 8 Pods nötig!) | **24 Stk.** (3× seitlich/Pod) | **ruthex Gewindeeinsatz M3 (100 Stück, M3×5,7)** | 100 Stk. | **€ 8,99** | [3DJake.at](https://www.3djake.at/ruthex/gewindeeinsatz-m3-100-stueck) |
 
 **Warenkorb-Varianten:**
 - **Variante A (Budget + Elegoo TPU 95A Green + ruthex M3):** € 11,19 + € 11,19 + € 14,39 + € 8,99 = **€ 45,76** *(+ € 5,49 Versand = € 51,25 → für ~4 € mehr lohnt sich direkt eine weitere Rolle für Gratisversand!)*

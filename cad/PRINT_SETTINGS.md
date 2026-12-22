@@ -1,31 +1,28 @@
-# 3D-Druck-Anleitung – SnooPods (8 Pods + grüne PodBase)
+# 3D-Druck-Anleitung – SnooPods v2 (Leichtbau-Tripod + seitliche Verschraubung)
 
-Alle 5 druckbaren Bauteile liegen sowohl als parametrische OpenSCAD-Quelldateien (`*.scad`) als auch als fertig exportierte, wasserdichte `.stl`-Dateien unter `cad/stl/` vor.
+Alle 5 druckbaren v2-Bauteile sind **komplett supportfrei**, gewichts- und materialoptimiert und als geprüfte, wasserdichte `.stl`-Dateien (`Simple: yes, Volumes: 2`) unter `cad/stl/` exportiert.
 
-## Übersicht der Druckteile (für 8 SnooPods)
+## Exakte Bauteilgewichte & Druckparameter (für 8 SnooPods v2)
 
-| STL-Datei | Menge (für 8 Pods) | Empf. Material (Snapmaker U1) | Schichthöhe | Wände / Infill | Support | Gewicht (1× / 8×) |
+| STL-Datei | Menge (8 Pods) | Empf. Material (Snapmaker U1) | Schichthöhe / Wände / Infill | Support | Gewicht (1× / 8×) | Ersparnis vs. v1 |
 |---|---:|---|---|---|---|---|
-| `stl/pod_base.stl` | **8×** | Elegoo Rapid PETG Black | 0,20 mm | 3 Wände / 25 % Gyroid | **Nein** | ~32 g / ~260 g |
-| `stl/pod_dome.stl` | **8×** | Elegoo Rapid PETG Transparent | 0,20 mm | 3 Wände / 100 % (Deckel) | **Nein** | ~18 g / ~150 g |
-| `stl/pod_collar.stl` | **8×** | **Elegoo TPU 95A Green** (oder Black) | 0,20 mm | 3 Wände / 20 % Gyroid | **Nein** | ~16 g / ~130 g |
-| `stl/snoopod_podbase.stl` | **8×** | **Elegoo TPU 95A Green** | 0,20 mm | 3 Wände / 15 % Gyroid | **Nein** | ~60 g / ~480 g |
-| `stl/pod_caddy.stl` | **1×** (Optional) | Elegoo Rapid PETG Black | 0,24 mm | 3 Wände / 15 % Gyroid | **Nein** | ~110 g |
+| `stl/pod_base.stl` | **8×** | Elegoo Rapid PETG Black | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~30,5 g / **244 g** | kompakter Ø 88 mm + 3-Arm-Tripod |
+| `stl/pod_dome.stl` | **8×** | Elegoo Rapid PETG Transparent | 0,20 mm / 2–3 Wände (1,0 mm Wand) | **Nein** | ~11,4 g / **91 g** | **−39 %** & hellere LEDs |
+| `stl/pod_collar.stl` | **8×** | **Elegoo TPU 95A Green** | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~12,8 g / **103 g** | **−21 %**, glatte Oberseite |
+| `stl/snoopod_podbase.stl` | **8×** | **Elegoo TPU 95A Green** | 0,20 mm / 3 Wände / 15 % Gyroid | **Nein** | ~26,3 g / **211 g** | **−56 %** (3-Bein Tripod!) |
+| `stl/pod_caddy.stl` | **1×** (Optional) | Elegoo Rapid PETG Black | 0,24 mm / 3 Wände / 15 % Gyroid | **Nein** | ~81,8 g | **−26 %** |
 
-> **Filament-Rechnung für 1 kg Elegoo TPU 95A Green:**
-> 8× `snoopod_podbase.stl` (~480 g) + 8× `pod_collar.stl` (~130 g) = **~610 g gesamt** → **1 einzige 1000 g Spule Elegoo TPU 95A Green (€ 14,39) reicht locker für alle 8 PodBases UND alle 8 Stoßschutz-Ringe** (inkl. ~390 g Reserve)!
+> **Material-Gesamtverbrauch für alle 8 SnooPods v2 (inkl. 8× grüne Tripod-PodBase + Caddy):**
+> - **Elegoo TPU 95A Green:** 8× PodBase (~211 g) + 8× Deckelring (~103 g) = **nur ~314 g gesamt!** (1 Spule 1000 g reicht für **über 3 komplette 8-Pod-Sets**!)
+> - **Elegoo Rapid PETG Black:** 8× Basis (~244 g) + 1× Caddy (~82 g) = **~326 g**
+> - **Elegoo Rapid PETG Transparent:** 8× Diffusor-Kuppel = **nur ~91 g**
 
-## Tipps für beste Lichtstreuung & Haltbarkeit
+## Tipps für den Snapmaker U1
 
-1. **Grüne Stabilisierungs-PodBase (`snoopod_podbase.stl`):**
-   - Druckt **komplett ohne Support** auf der flachen Anti-Rutsch-Unterseite (am Snapmaker U1 per *Manual Loading*, 25–40 mm/s, Dynamic Flow Calibration AUS).
-   - Durch **15 % Gyroid-Infill** und 3 Wände bleibt die PodBase flexibel genug, um den SnooPod in 1 Sekunde einzuklicken, bietet aber maximalen Kippschutz auf Rasen, Kunstrasen & Hallenboden.
-   - **Snapmaker-U1 Multi-Color-Tipp:** Du kannst im *Snapmaker Orca* Slicer den erhabenen **`SNOOPODS`**-Schriftzug auf der grünen PodBase per *Color Painting* in Schwarz oder Weiß einfärben (2. Toolhead)!
-2. **Diffusor-Kuppel (`pod_dome.stl`):**
-   - Die STL ist bereits **um 180° gedreht** (flache Oberseite auf dem Druckbett) → druckt **komplett ohne Support** und ergibt eine perfekt glatte bzw. leicht strukturierte Schlagfläche (bei strukturierter PEI-Platte!).
-   - Nutze **transparentes / milchweißes PETG** – durch `1,2 mm` Wandstärke streut der 12-LED-WS2812B-Ring das Licht gleichmäßig über die gesamte Kuppel.
-3. **Stoßschutz-Ring (`pod_collar.stl`):**
-   - Gedruckt in **Elegoo TPU 95A Green** (passend zur PodBase) oder **Black** (für starken Kontrast).
-4. **Einschmelzmuttern (`pod_base.stl`):**
-   - Bohrungen (`Ø 4,2 mm × 6,0 mm`) passen direkt für **ruthex M3×5,7** Messing-Gewindeeinsätze.
-   - Falls du stattdessen direkt M3-Schrauben ins Kunststoffgewinde schneiden willst, ändere in `cad/pod_params.scad` einfach `INSERT_HOLE_D = 2.8;` und exportiere `pod_base.stl` neu.
+1. **Seitliche 120°-Verschraubung (`pod_base.stl` + `pod_collar.stl`):**
+   - Pro Pod werden nur noch **3× M3×6 mm Schrauben** und **3× ruthex M3 Einschmelzmuttern** benötigt (24 statt 32 für 8 Pods!).
+   - `pod_collar.stl` liegt bereits **mit der glatten Oberseite nach unten** auf dem Druckbett → perfekt glatte, schraubenfreie Oberfläche ohne Support!
+2. **Grüne 3-Bein-Tripod-PodBase (`snoopod_podbase.stl`):**
+   - Am Snapmaker U1 für TPU unbedingt **Manual Loading** (kein Auto-Feed), **Dynamic Flow Calibration AUS**, 25–40 mm/s.
+   - Die 3 Tripod-Füße haben Ø 4,6 mm Ösen für optionale Rasen-Heringe bei Outdoor-Training.
+   - Der gebogene **`SNOOPODS`**-Schriftzug vorne lässt sich in *Snapmaker Orca* per *Color Painting* direkt 2-farbig drucken.

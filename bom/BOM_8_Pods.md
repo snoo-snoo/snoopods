@@ -32,11 +32,11 @@ Diese Stückliste deckt den Bau von **8 baugleichen SnooPods** ab (1× Master-Po
 
 | Pos | Material / Teil | Spezifikation | Menge / Pod | Gesamt (8 Pods) | Kosten ca. |
 |---:|---|---|---:|---:|---:|
-| 13 | **Filament Gehäuse (Basis)** | PETG oder PLA+ Schwarz/Anthrazit (~32 g pro Pod inkl. Basis) | ~32 g | ~260 g | 6,00 € |
-| 14 | **Filament Diffusor-Kuppel** | **Transparentes / Milchweißes PETG oder PLA** (~18 g pro Pod) | ~18 g | ~150 g | 4,00 € |
-| 15 | **Filament Stoßschutz-Ring** | **TPU 95A Schwarz** (optional auch PETG, ~16 g pro Pod) | ~16 g | ~130 g | 4,50 € |
-| 16 | **Schrauben M3×10 mm** | Zylinderkopf (DIN 912) oder Senkkopf, Edelstahl | 4 | 32 | 2,50 € |
-| 17 | **Gewindeeinsätze M3** | M3×4×5 mm Einschmelzmuttern (Messing) **oder** M3 Sechskantmuttern | 4 | 32 | 3,00 € |
+| 13 | **Filament Gehäuse (Basis + Caddy)** | Elegoo Rapid PETG Black (~30,5 g/Pod + ~82 g Caddy) | ~30,5 g | ~244 g (+82 g) | 5,00 € |
+| 14 | **Filament Diffusor-Kuppel** | **Elegoo Rapid PETG Transparent** (1,0 mm Wand, ~11,4 g/Pod) | ~11,4 g | ~91 g | 2,50 € |
+| 15 | **Filament Tripod-PodBase + Deckelring** | **Elegoo TPU 95A Green** (~26,3 g PodBase + ~12,8 g Ring = ~39 g/Pod!) | ~39,1 g | ~314 g | 5,50 € |
+| 16 | **Schrauben M3×6 mm (seitlich!)** | Linsen- oder Zylinderkopf (ISO 7380 / DIN 912), Edelstahl (3× im 120°-Raster) | 3 | 24 | 2,00 € |
+| 17 | **Gewindeeinsätze M3 (seitlich!)** | ruthex M3×5,7 mm Einschmelzmuttern (Messing, 3× horizontal/Pod) | 3 | 24 | 2,50 € |
 | 18 | **Anti-Rutsch-Pad (Boden)** | Moosgummi / Silikon-Anti-Rutsch-Matte 2 mm (Ø 78 mm ausschneiden) | 1 | 8 | 3,50 € |
 | 19 | **Doppelseitiges Schaumklebeband** | 3M VHB / Montageband (für Akku & LED-Ring) | ~5 cm | ~40 cm | 1,50 € |
 | | | **Zwischensumme Mechanik & 3D-Druck** | | | **~25,00 €** |

@@ -11,11 +11,11 @@ Pos,Kategorie,Bauteil,Spezifikation,Menge_pro_Pod,Gesamt_8_Pods,Empfohlene_Kaufm
 10,Elektronik,Widerstand 100 kOhm,1/4W Metallschicht 1%,2,16,25,0.03,0.48,1:1 Spannungsteiler fuer Akkustand-Messung
 11,Elektronik,Zener-Diode 3.3V,BZX55C3V3 oder 1N4728A,1,8,15,0.08,0.64,Ueberspannungsschutz fuer ESP32 ADC am Piezo
 12,Elektronik,Kondensator,Elko 220uF oder 470uF 10V radial,1,8,10,0.10,0.80,Pufferkondensator direkt an VCC/GND des LED-Rings
-13,3D-Druck,Filament Basis,PETG oder PLA+ Schwarz (~32g/Pod),32g,260g,1 Rolle 1kg,0.75,6.00,Anteilige Filamentkosten
-14,3D-Druck,Filament Diffusor,PETG oder PLA Transparent/Milchweiss (~18g/Pod),18g,150g,1 Rolle 1kg,0.50,4.00,1.0mm Wandstaerke fuer optimale Lichtstreuung
-15,3D-Druck,Filament PodBase & Bumper,Elegoo TPU 95A Green (~76g/Pod inkl. PodBase + Ring),76g,610g,1 Rolle 1kg (3DJake.at),14.39,14.39,Reicht fuer 8x snoopod_podbase.stl + 8x pod_collar.stl
-16,Mechanik,Schrauben M3x10,DIN 912 Zylinderkopf Edelstahl,4,32,50,0.08,2.50,Befestigung Bumper-Ring auf Basis
-17,Mechanik,Gewindeeinsaetze M3,M3x4x5mm Messing Einschmelzmuttern,4,32,50,0.09,3.00,In die 4 Basis-Dome einschmelzen
+13,3D-Druck,Filament Basis & Caddy,Elegoo Rapid PETG Black (~30.5g/Pod + 82g Caddy),30.5g,326g,1 Rolle 1kg (3DJake.at),11.19,11.19,Kompakter Ø 88mm Leichtbau
+14,3D-Druck,Filament Diffusor,Elegoo Rapid PETG Transparent (~11.4g/Pod),11.4g,91g,1 Rolle 1kg (3DJake.at),11.19,11.19,1.0mm Wandstaerke fuer optimale Lichtstreuung
+15,3D-Druck,Filament Tripod-PodBase & Deckel,Elegoo TPU 95A Green (~26.3g Tripod + 12.8g Ring),39.1g,314g,1 Rolle 1kg (3DJake.at),14.39,14.39,Reicht fuer 8x snoopod_podbase.stl + 8x pod_collar.stl (ueber 680g Reserve!)
+16,Mechanik,Schrauben M3x6 (seitlich),ISO 7380 oder DIN 912 Edelstahl (3x 120 Grad/Pod),3,24,50,0.08,2.00,Seitliche Verschraubung statt von oben
+17,Mechanik,Gewindeeinsaetze M3 (seitlich),ruthex M3x5.7 Messing Einschmelzmuttern (3x/Pod),3,24,100 (3DJake.at),8.99,8.99,Horizontal in die 3 Tripod-Bloecke einschmelzen
 18,Mechanik,Anti-Rutsch-Pad,Moosgummi oder Silikonmatte 2mm (D=78mm),1,8,1 Matte,0.44,3.50,Auf Unterseite kleben
 19,Mechanik,Montageband,Doppelseitiges Schaumklebeband 3M,5cm,40cm,1 Rolle,0.19,1.50,Fixierung Akku & LED-Ring
 20,Verbrauch,Silikonlitze,26 AWG Rot/Schwarz/Gelb,0.5m,4m,1 Set,0.50,4.00,Interne Verdrahtung

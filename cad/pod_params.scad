@@ -1,63 +1,62 @@
 // ============================================================================
-// BlazePods DIY - Zentrale Konstruktionsparameter (in mm)
-// Kollisionsfreie Radial-Abstimmung:
-//   Kuppel R = 35.5 | Collar-Öffnung R = 36.2 | Kuppel-Kragen R = 38.8
-//   Collar-Tasche R = 39.2 | M3-Lochkreis R = 42.5 | Basis R = 47.0 | TPU R = 48.0
+// SnooPods v2 - Zentrale Konstruktionsparameter (Leichtbau & Tripod-Design)
+// Alle Maße in mm – optimiert für minimalen Materialeinsatz & seitliche M3-Schrauben!
 // ============================================================================
 
 $fn = 96;
 
-// --- Hauptabmessungen Pod ---
-POD_OD            = 94.0;   // Außendurchmesser Basis (R = 47.0 mm)
-POD_WALL          = 3.0;    // Wandstärke Gehäuse (Innenradius = 44.0 mm)
-BASE_H            = 19.0;   // Höhe Gehäusebasis
-FLOOR_T           = 2.6;    // Bodenstärke inkl. Anti-Rutsch-Aussparung
-PAD_RECESS_D      = 78.0;   // Aussparung Unterseite für Moosgummi/Silikonpad
-PAD_RECESS_H      = 1.2;    // Tiefe der Bodenaussparung
+// --- Kompakte Hauptabmessungen Pod (v2: Ø 88 mm statt 94 mm -> ~35% leichter!) ---
+POD_OD            = 88.0;   // Außendurchmesser Basis (bündig mit Überwurfdeckel)
+POD_WALL          = 2.0;    // Leichtbau-Wandstärke (stabil dank 3-Arm-Tripod-Rippen)
+BASE_H            = 17.5;   // Gesamthöhe der Basis inkl. gestuftem Deckelsitz
+STEP_H            = 7.0;    // Höhe der oberen Stufe, über die der Deckel seitlich greift
+STEP_OD           = 83.4;   // Außendurchmesser der oberen Stufe (2.3 mm Platz für Collar-Mantel)
+FLOOR_T           = 1.8;    // Schlanke, stabile Bodenplatte
 
-// --- Schrauben & M3 Einschmelzmuttern ---
-SCREW_RING_R      = 42.5;   // Lochkreisradius (4x bei 45°, 135°, 225°, 315°)
-INSERT_HOLE_D     = 4.2;    // Bohrung für M3x4x5mm Messing-Gewindeeinsatz
-INSERT_HOLE_H     = 6.0;
-M3_CLEAR_D        = 3.4;    // Durchgangsloch M3 im Bumper-Ring
-M3_HEAD_D         = 5.8;    // Senkung für M3 DIN 912 Zylinderkopf (R=2.9 -> ab R=39.6!)
-M3_HEAD_H         = 3.4;
-BOSS_OD           = 7.6;    // Außendurchmesser Schraubdom (verschmilzt sauber mit Wand)
+// --- Seitliche M3-Verschraubung im 120°-Tripod-Raster (KEINE Schrauben von oben!) ---
+// 3 Punkte bei 30°, 150°, 270° (lässt 0° USB-C & 180° Schiebeschalter komplett frei!)
+TRIPOD_ANGLES     = [30, 150, 270];
+SIDE_SCREW_Z      = BASE_H - STEP_H / 2;  // Mittig auf der 7 mm Überlappungsstufe (Z = 14.0 mm)
+INSERT_HOLE_D     = 4.2;    // Horizontale Bohrung für ruthex M3x5,7 / M3x4x5 Messingeinsatz
+INSERT_HOLE_DEPTH = 6.2;
+M3_CLEAR_D        = 3.4;    // Seitliches Durchgangsloch im Collar-Skirt
+M3_HEAD_D         = 5.8;    // Seitliche Senkung für bündige M3x6mm Zylinder-/Linsenkopfschraube
+M3_HEAD_DEPTH     = 1.4;
 
-// --- Elektronik-Komponenten ---
+// --- Elektronik-Komponenten (kompakt & leicht zugänglich) ---
 // 1S LiPo 603048 / 503040 (max. 50 x 34 x 9 mm)
-BATT_L            = 52.0;
-BATT_W            = 35.0;
-BATT_H            = 9.2;
+BATT_L            = 51.0;
+BATT_W            = 34.5;
 
 // WS2812B 12-LED Ring (OD ~37 mm, ID ~23 mm)
-LED_RING_OD       = 38.2;
-LED_RING_ID       = 21.8;
-LED_SHELF_Z       = 12.2;   // Z-Höhe der Zwischenplattform (über Akku)
+LED_RING_OD       = 38.0;
+LED_SHELF_Z       = 11.2;   // Z-Höhe der 3-Arm-LED-Plattform (über Akku)
 
 // 12x12x7.3mm Taktiler Taster (zentral)
 BTN_SIZE          = 12.4;
-BTN_WALL          = 1.6;
+BTN_WALL          = 1.4;
 
-// TP4056 USB-C Modul (26 x 17 mm)
+// TP4056 USB-C Modul (+X / 0°) & SS12D00G3 Schiebeschalter (-X / 180°)
 USBC_SLOT_W       = 11.2;
-USBC_SLOT_H       = 5.4;
-USBC_CENTER_Z     = 6.2;
+USBC_SLOT_H       = 5.2;
+USBC_CENTER_Z     = 5.4;
 
-// SS12D00G3 Schiebeschalter
 SW_SLOT_W         = 6.8;
 SW_SLOT_H         = 3.6;
-SW_CENTER_Z       = 7.0;
+SW_CENTER_Z       = 5.8;
 
-// --- Diffusor-Kuppel & TPU Bumper-Ring ---
-DOME_OD           = 71.0;   // Sichtbarer Kuppeldurchmesser (R = 35.5 mm)
-DOME_FLANGE_OD    = 77.6;   // Gefangener Haltekragen (R = 38.8 mm, frei von M3!)
-DOME_FLANGE_H     = 1.6;    // Dicke des Haltekragens
-DOME_WALL         = 1.2;    // Diffusor-Wandstärke
-DOME_H            = 10.5;   // Kuppelhöhe über Basis-Oberkante
+// --- Diffusor-Kuppel (v2: 1.0 mm Wand & hohler Stempel -> heller & leichter!) ---
+DOME_OD           = 70.0;   // Sichtbare Schlagkuppel
+DOME_FLANGE_OD    = 75.4;   // Gefangener Haltekragen unter der glatten Deckel-Lippe
+DOME_FLANGE_H     = 1.4;
+DOME_WALL         = 1.0;    // 1.0 mm Diffusorwand (max. Lichtausbeute & leicht!)
+DOME_H            = 9.8;    // Flache, sportliche Bauhöhe
 PIEZO_SEAT_D      = 27.6;   // Aufnahme für 27 mm Piezo-Scheibe
 
-COLLAR_OD         = 96.0;   // TPU-Stoßschutz-Ring (1 mm Überstand rundum)
-COLLAR_INNER_D    = 72.4;   // 0.7 mm radiales Spiel rund um die 71 mm Kuppel
-COLLAR_H          = 8.4;    // Höhe des Halterings
-COLLAR_LIP_H      = 3.2;    // Überdeckung für freien Hub (~1.6 mm) der Kuppel
+// --- Glatter Überwurf-Deckelring (v2: seitlich verschraubt, oben 100% glatt!) ---
+COLLAR_OD         = 88.2;   // Bündig mit Basis (minimaler 0.1 mm Schutzüberstand)
+COLLAR_INNER_D    = 71.2;   // 0.6 mm radiales Spiel rund um die 70 mm Kuppel
+COLLAR_SKIRT_ID   = STEP_OD + 0.4;  // 83.8 mm (0.2 mm Spiel über oberer Basis-Stufe)
+COLLAR_TOP_H      = 4.6;    // Schlanke glatte Oberkante über Basis-Oberkante
+COLLAR_TOTAL_H    = STEP_H + COLLAR_TOP_H; // 11.6 mm Gesamthöhe (7.0 mm Skirt + 4.6 mm Lippe)
+COLLAR_LIP_CLEAR  = 2.6;    // Freier vertikaler Hub (~1.2 mm) für die Kuppel
